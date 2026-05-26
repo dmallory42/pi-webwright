@@ -4,6 +4,14 @@
   "description": "Pi package that ports Microsoft's Webwright code-as-action browser automation skill and slash commands.",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/dmallory42/pi-webwright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dmallory42/pi-webwright/issues"
+  },
+  "homepage": "https://github.com/dmallory42/pi-webwright#readme",
   "keywords": [
     "pi-package",
     "pi",
@@ -13,7 +21,8 @@
   ],
   "pi": {
     "extensions": ["./extensions"],
-    "skills": ["./skills"]
+    "skills": ["./skills"],
+    "image": "https://raw.githubusercontent.com/dmallory42/pi-webwright/main/assets/pi-webwright-airbnb-demo.png"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"

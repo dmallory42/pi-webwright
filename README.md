@@ -6,6 +6,12 @@ Webwright treats browser automation as code-as-action: Pi writes and debugs Play
 
 ## Install
 
+From npm:
+
+```bash
+pi install npm:pi-webwright
+```
+
 From this checkout:
 
 ```bash

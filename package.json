@@ -1,0 +1,28 @@
+{
+  "name": "pi-webwright",
+  "version": "0.1.0",
+  "description": "Pi package that ports Microsoft's Webwright code-as-action browser automation skill and slash commands.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "webwright",
+    "playwright",
+    "browser-automation"
+  ],
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
